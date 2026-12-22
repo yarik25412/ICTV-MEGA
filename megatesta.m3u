@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Mega.ua" tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" group-title="Украина",Мега HD (1080p, st3)
+https://st3.wallantis.com/8100/video.m3u8?token=WhobqY9BarAQSVrK
+#EXTINF:-1 tvg-id="Mega.ua" tvg-logo="https://icon.uspeh.my/icon/%D0%9C%D0%B5%D0%B3%D0%B0%20HD.png" group-title="Украина",Мега HD (1080p, st3, токен 2)
+https://st3.wallantis.com/8100/video.m3u8?token=JNbLLwxquHVfzGHP
